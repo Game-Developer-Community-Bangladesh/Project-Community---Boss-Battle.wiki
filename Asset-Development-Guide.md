@@ -19,7 +19,7 @@
     
 *   Z-Brush for Sculpting
     
-*   Game Engine: Unity (Version: 2022.3.14f1)
+*   Game Engine: Unity (Version: 6000.0.5f1)
     
 
 ### **Polygon requirements**
